@@ -80,9 +80,16 @@ tasks {
                 D8.run(
                     D8Command
                         .builder()
-                        .addProgramResourceProvider(ArchiveResourceProvider.fromArchive(patchesPath, true))
-                        .addClasspathFiles(classpath.files.filter { it.exists() }.map { it.toPath() })
-                        .setMode(CompilationMode.DEBUG)
+                        .addProgramResourceProvider(
+                            ArchiveResourceProvider.fromArchive(
+                                patchesPath,
+                                true,
+                            ),
+                        ).addClasspathFiles(
+                            classpath.files
+                                .filter { it.exists() }
+                                .map { it.toPath() },
+                        ).setMode(CompilationMode.DEBUG)
                         .setMinApiLevel(26)
                         .setOutput(outputPath, OutputMode.ClassFile)
                         .build(),
@@ -109,8 +116,10 @@ tasks {
             animalsnifferClasspath = configurations["animalsniffer"]
             // Only used to show source lines in the report.
             sourcesDirs = sourceSets["main"].allSource.sourceDirectories
-            reports.text.outputLocation = layout.buildDirectory.file("reports/animalsniffer/patches.text")
-            reports.csv.outputLocation = layout.buildDirectory.file("reports/animalsniffer/patches.csv")
+            reports.text.outputLocation =
+                layout.buildDirectory.file("reports/animalsniffer/patches.text")
+            reports.csv.outputLocation =
+                layout.buildDirectory.file("reports/animalsniffer/patches.csv")
         }
 
     check {

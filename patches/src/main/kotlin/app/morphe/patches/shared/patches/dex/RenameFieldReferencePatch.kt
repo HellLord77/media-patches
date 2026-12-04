@@ -1,8 +1,6 @@
 package app.morphe.patches.shared.patches.dex
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.patch.BytecodePatchContext
-import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
@@ -53,8 +51,8 @@ fun renameFieldReferencePatch(
     }
 }
 
-fun obfuscateExtensionFieldReferencePatch(fieldReferenceMap: Map<String, Map<String, BytecodePatchContext.() -> String>>) =
-    bytecodePatch {
+fun obfuscateExtensionFieldReferencePatch(fieldReferenceMap: Map<String, Map<String, () -> String>>) =
+    patch {
         val lazyFieldReferenceMap = mutableMapOf<String, Map<String, String>>()
 
         dependsOn(renameFieldReferencePatch(lazyFieldReferenceMap, ClassDef::isExtension))
@@ -63,7 +61,7 @@ fun obfuscateExtensionFieldReferencePatch(fieldReferenceMap: Map<String, Map<Str
             fieldReferenceMap.forEach { (classDescriptor, fieldMap) ->
                 lazyFieldReferenceMap[classDescriptor] =
                     fieldMap.mapValues { (_, executeBlock) ->
-                        executeBlock(this)
+                        executeBlock()
                     }
             }
         }

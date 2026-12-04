@@ -1,9 +1,7 @@
 package app.morphe.patches.shared.patches.dex
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.PatchException
-import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.getReference
@@ -76,17 +74,17 @@ fun addSetterMethodPatch(
 }
 
 fun addSetterMethodPatch(
-    fieldReferenceProvider: BytecodePatchContext.() -> FieldReference,
+    fieldReferenceProvider: () -> FieldReference,
     methodName: String? = null,
     moduleName: String? = null,
     isFluent: Boolean = false,
-) = bytecodePatch {
+) = patch {
     val fieldReference = MutableFieldReference("", "", "")
 
     dependsOn(addSetterMethodPatch(fieldReference, methodName, moduleName, isFluent))
 
     execute {
-        fieldReferenceProvider(this).apply {
+        fieldReferenceProvider().apply {
             fieldReference.definingClass = definingClass
             fieldReference.name = name
             fieldReference.type = type

@@ -1,8 +1,6 @@
 package app.morphe.patches.shared.patches.dex
 
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.patch.BytecodePatchContext
-import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
@@ -50,15 +48,15 @@ fun renameClassPatch(
     }
 }
 
-fun obfuscateExtensionClassPatch(classMap: Map<String, BytecodePatchContext.() -> String>) =
-    bytecodePatch {
+fun obfuscateExtensionClassPatch(classMap: Map<String, () -> String>) =
+    patch {
         val lazyClassMap = mutableMapOf<String, String>()
 
         dependsOn(renameClassPatch(lazyClassMap, ClassDef::isExtension))
 
         execute {
             classMap.forEach { (classDescriptor, executeBlock) ->
-                lazyClassMap[classDescriptor] = executeBlock(this)
+                lazyClassMap[classDescriptor] = executeBlock()
             }
         }
     }
