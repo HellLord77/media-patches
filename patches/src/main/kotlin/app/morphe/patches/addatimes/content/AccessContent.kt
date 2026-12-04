@@ -6,9 +6,7 @@ import app.morphe.patches.addatimes.shared.Constants.COMPATIBILITY_ADDATIMES
 import app.morphe.patches.addatimes.shared.Constants.COMPATIBILITY_ADDATIMES_TV
 
 @Suppress("unused")
-val accessContent =
-    accessContentPatch("Access content", COMPATIBILITY_ADDATIMES, sharedExtensionPatch)
+val accessContent = accessContentPatch(COMPATIBILITY_ADDATIMES, sharedExtensionPatch)
 
 @Suppress("unused")
-val accessContentTv =
-    accessContentPatch("Access content (TV)", COMPATIBILITY_ADDATIMES_TV, sharedExtensionPatchTv)
+val accessContentTv = accessContentPatch(COMPATIBILITY_ADDATIMES_TV, sharedExtensionPatchTv)

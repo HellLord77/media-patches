@@ -1,13 +1,13 @@
 package app.morphe.patches.hoichoi.user
 
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI
 import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI_TV
 
 @Suppress("unused")
 val anonymousUserPatch =
-    bytecodePatch(
+    patch(
         name = "Anonymous user",
         description = "Log in as subscribed anonymous user.",
         default = true,

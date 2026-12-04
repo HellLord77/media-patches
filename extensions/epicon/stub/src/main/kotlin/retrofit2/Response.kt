@@ -3,7 +3,6 @@ package retrofit2
 import okhttp3.Response
 import okhttp3.internal.http.RealResponseBody
 
-@Suppress("unused")
 class Response<T>(
     private val rawResponse: Response,
     private val body: T?,

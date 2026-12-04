@@ -4,7 +4,7 @@ import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.Patch
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.matchSingle
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
@@ -13,14 +13,13 @@ import com.android.tools.smali.dexlib2.immutable.reference.ImmutableMethodRefere
 private const val EXTENSION_CLASS = "Lapp/morphe/extension/addatimes/patches/AnonymousUserPatch;"
 
 fun anonymousUserPatch(
-    patchName: String,
     compatibility: Compatibility,
     sharedExtensionPatch: Patch,
     onCreateFingerprint: Fingerprint,
-) = bytecodePatch(
-    patchName,
-    "Log in as anonymous user.",
-    true,
+) = patch(
+    name = "Anonymous user",
+    description = "Log in as anonymous user.",
+    default = true,
 ) {
     compatibleWith(compatibility)
 

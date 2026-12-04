@@ -3,7 +3,7 @@ package app.morphe.patches.hoichoi.content
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.Patch
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.matchSingle
 import app.morphe.patcher.util.p0Register
 import app.morphe.patches.shared.Type
@@ -21,11 +21,10 @@ private const val EXTENSION_CLASS =
     "Lapp/morphe/extension/hoichoi/interceptors/EntitlementInterceptor;"
 
 fun accessContentPatch(
-    name: String,
     compatibility: Compatibility,
     sharedExtensionPatch: Patch,
-) = bytecodePatch(
-    name = name,
+) = patch(
+    name = "Access content",
     description = "Enables access to content.",
     default = true,
 ) {

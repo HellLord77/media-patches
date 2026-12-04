@@ -2,7 +2,7 @@ package app.morphe.patches.iscreen.user
 
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.getReference
 import app.morphe.patcher.util.matchAllMethodIndicesForEach
 import app.morphe.patcher.util.matchSingle
@@ -20,7 +20,7 @@ private const val EXTENSION_CLASS = "Lapp/morphe/extension/iscreen/patches/TempU
 
 @Suppress("unused")
 val tempUserPatch =
-    bytecodePatch(
+    patch(
         name = "Temp user",
         description = "Log in as subscribed temp user.",
         default = true,
@@ -34,6 +34,7 @@ val tempUserPatch =
                 .matchSingle()
                 .method
                 .returnEarly(true)
+
             PreferenceUtil.IsTVodSubscribedFingerprint
                 .matchSingle()
                 .method

@@ -8,8 +8,8 @@ import app.morphe.patcher.patch.FormFactor
 object Constants {
     val COMPATIBILITY_HOICHOI =
         Compatibility(
-            name = "Hoichoi",
             packageName = "com.viewlift.hoichoi",
+            name = "Hoichoi",
             apkFileType = ApkFileType.XAPK,
             appIconColor = 0xBF0A2B,
             signatures = setOf("904a1603367960be38acacaa193df810c3a9868a485da82186da02def4763717"),
@@ -22,8 +22,8 @@ object Constants {
 
     val COMPATIBILITY_HOICHOI_TV =
         Compatibility(
-            name = "Hoichoi",
             packageName = "com.viewlift.hoichoi",
+            name = "Hoichoi",
             appIconColor = 0xD90B31,
             apkFileType = ApkFileType.XAPK,
             signatures = setOf("904a1603367960be38acacaa193df810c3a9868a485da82186da02def4763717"),

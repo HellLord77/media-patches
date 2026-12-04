@@ -98,7 +98,6 @@ private fun generatePatchList(
 }
 
 /** JSON representation of a patch entry in patches-list.json. */
-@Suppress("unused")
 private class JsonPatch(
     val name: String? = null,
     val description: String? = null,
@@ -121,7 +120,6 @@ private class JsonPatch(
 }
 
 /** JSON representation of a compatible app entry, including name and per-version metadata. */
-@Suppress("unused")
 private class JsonCompatibility(
     /** Android package name, e.g. com.google.android.youtube. */
     val packageName: String,

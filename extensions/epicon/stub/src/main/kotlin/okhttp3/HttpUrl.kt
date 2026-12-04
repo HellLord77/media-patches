@@ -1,6 +1,5 @@
 package okhttp3
 
-@Suppress("unused")
 class HttpUrl(
     val scheme: String,
     val username: String,

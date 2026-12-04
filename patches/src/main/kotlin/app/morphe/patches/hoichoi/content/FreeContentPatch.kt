@@ -1,13 +1,12 @@
 package app.morphe.patches.hoichoi.content
 
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
 import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI
 import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI_TV
 
-@Suppress("unused")
 val freeContentPatch =
-    bytecodePatch(
+    patch(
         name = "Free content",
         description = "Marks content as free.",
         default = true,

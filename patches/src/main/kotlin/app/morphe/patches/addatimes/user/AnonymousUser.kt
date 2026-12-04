@@ -10,7 +10,6 @@ import app.morphe.patches.addatimes.shared.morphe.com.addatimes.addatimes.Hilt_A
 @Suppress("unused")
 val anonymousUser =
     anonymousUserPatch(
-        "Anonymous user",
         COMPATIBILITY_ADDATIMES,
         sharedExtensionPatch,
         AddaTimesApp.OnCreateFingerprint,
@@ -19,7 +18,6 @@ val anonymousUser =
 @Suppress("unused")
 val anonymousUserTv =
     anonymousUserPatch(
-        "Anonymous user (TV)",
         COMPATIBILITY_ADDATIMES_TV,
         sharedExtensionPatchTv,
         Hilt_AddatimesTvApp.OnCreateFingerprint,

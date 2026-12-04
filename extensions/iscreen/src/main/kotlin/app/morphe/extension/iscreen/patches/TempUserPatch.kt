@@ -4,11 +4,13 @@ package app.morphe.extension.iscreen.patches
 
 import app.morphe.extension.shared.Logger
 import app.morphe.extension.shared.Utils
+import com.rockstreamer.iscreen.util.PreferenceUtil
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
 import org.json.JSONObject
+import com.rockstreamer.iscreentv.utils.PreferenceUtil as PreferenceUtilTv
 
 private val authToken by lazy {
     val body =
@@ -50,9 +52,7 @@ private fun getRefreshToken(
 }
 
 @Suppress("unused")
-fun getRefreshToken(self: com.rockstreamer.iscreen.util.PreferenceUtil): String =
-    getRefreshToken(self::getRefreshToken, self::setRefreshToken)
+fun getRefreshToken(self: PreferenceUtil): String = getRefreshToken(self::getRefreshToken, self::setRefreshToken)
 
 @Suppress("unused")
-fun getRefreshToken(self: com.rockstreamer.iscreentv.utils.PreferenceUtil): String =
-    getRefreshToken(self::getRefreshToken, self::setRefreshToken)
+fun getRefreshToken(self: PreferenceUtilTv): String = getRefreshToken(self::getRefreshToken, self::setRefreshToken)

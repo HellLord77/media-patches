@@ -8,8 +8,7 @@ import app.morphe.patches.epicon.shared.morphe.com.epicchannel.epicon.model.cont
 @Suppress("unused")
 val freeContent =
     freeContentPatch(
-        name = "Free content",
-        compatibility = COMPATIBILITY_EPICON,
+        COMPATIBILITY_EPICON,
         Content.GetFree_PremiumFingerprint,
         Content.Is_PremiumFingerprint,
     )
@@ -17,8 +16,7 @@ val freeContent =
 @Suppress("unused")
 val freeContentTv =
     freeContentPatch(
-        name = "Free content (TV)",
-        compatibility = COMPATIBILITY_EPICON_TV,
+        COMPATIBILITY_EPICON_TV,
         ContentTv.GetFree_PremiumFingerprint,
         ContentTv.Is_PremiumFingerprint,
     )

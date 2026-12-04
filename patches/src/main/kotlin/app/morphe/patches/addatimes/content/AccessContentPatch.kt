@@ -3,7 +3,7 @@ package app.morphe.patches.addatimes.content
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.Patch
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.matchSingle
 import app.morphe.patcher.util.p0Register
 import app.morphe.patches.shared.Type
@@ -18,13 +18,12 @@ private const val EXTENSION_CLASS =
     "Lapp/morphe/extension/addatimes/interceptors/PlayVideoInterceptor;"
 
 fun accessContentPatch(
-    name: String,
     compatibility: Compatibility,
     sharedExtensionPatch: Patch,
-) = bytecodePatch(
-    name,
-    "Enables access to content.",
-    true,
+) = patch(
+    name = "Access content",
+    description = "Enables access to content.",
+    default = true,
 ) {
     compatibleWith(compatibility)
 

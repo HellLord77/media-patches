@@ -3,6 +3,9 @@ package app.morphe.patches.shared.patches.dex
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.classDefForEach
+import app.morphe.patcher.patch.mutableClassDefBy
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.matchSingle
 import app.morphe.patcher.util.proxy.mutableTypes.MutableAnnotation.Companion.toMutable
 import app.morphe.patcher.util.proxy.mutableTypes.MutableField.Companion.toMutable
@@ -20,7 +23,7 @@ import com.android.tools.smali.dexlib2.rewriter.Rewriters
 fun renameMethodReferencePatch(
     methodReferenceMap: Map<String, Map<String, String>>,
     custom: ((classDef: ClassDef) -> Boolean)? = null,
-) = bytecodePatch {
+) = patch {
     val rewriter =
         DexRewriter(
             object : RewriterModule() {

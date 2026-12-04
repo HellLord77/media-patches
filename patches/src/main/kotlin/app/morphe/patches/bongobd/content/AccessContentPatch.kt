@@ -2,7 +2,7 @@ package app.morphe.patches.bongobd.content
 
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.getReference
 import app.morphe.patcher.util.matchAllMethodIndicesForEach
 import app.morphe.patches.bongobd.extension.sharedExtensionPatch
@@ -23,9 +23,8 @@ import com.android.tools.smali.dexlib2.immutable.reference.ImmutableMethodRefere
 
 private const val EXTENSION_CLASS = "Lapp/morphe/extension/bongo/patches/AccessContentPatch;"
 
-@Suppress("unused")
 val accessContentPatch =
-    bytecodePatch(
+    patch(
         name = "Access content",
         description = "Enables access to content.",
         default = true,

@@ -1,6 +1,6 @@
 package app.morphe.patches.addatimes.video
 
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 import app.morphe.patches.addatimes.shared.Constants.COMPATIBILITY_ADDATIMES
 import app.morphe.patches.addatimes.shared.Constants.COMPATIBILITY_ADDATIMES_TV
 import app.morphe.patches.shared.morphe.androidx.media3.exoplayer.dash.DashMediaSource
@@ -10,7 +10,7 @@ import app.morphe.patches.shared.patches.dex.renameClassPatch
 
 @Suppress("unused")
 val defaultSourcePatch =
-    bytecodePatch(
+    patch(
         name = "Default source",
         description = "Use default media source for video player.",
         default = true,
