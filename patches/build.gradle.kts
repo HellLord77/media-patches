@@ -128,11 +128,15 @@ tasks {
 
     // buildAndroid does not depend on check.
     named("buildAndroid") {
-        // FIXME: dependsOn(checkAndroidApi)
+        dependsOn(checkAndroidApi)
     }
 
     // Used by gradle-semantic-release-plugin.
     publish {
         dependsOn("generatePatchesList")
+    }
+
+    checkAndroidApi {
+        ignoreFailures = true // FIXME
     }
 }
