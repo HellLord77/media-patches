@@ -20,7 +20,7 @@ object Constants {
                 ),
         )
 
-    val COMPATIBILITY_HOICHOITV =
+    val COMPATIBILITY_HOICHOI_TV =
         Compatibility(
             name = "Hoichoi",
             packageName = "com.viewlift.hoichoi",

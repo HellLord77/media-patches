@@ -5,6 +5,9 @@ import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.fieldAccess
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.getReference
+import app.morphe.patcher.util.matchAllMethodIndicesForEach
+import app.morphe.patcher.util.matchSingle
 import app.morphe.patches.epicon.extension.sharedExtensionPatch
 import app.morphe.patches.epicon.extension.sharedExtensionPatchTv
 import app.morphe.patches.epicon.shared.Constants.COMPATIBILITY_EPICON
@@ -21,9 +24,6 @@ import app.morphe.patches.shared.patches.dex.addSetterMethodPatch
 import app.morphe.patches.shared.patches.dex.obfuscateExtensionClassPatch
 import app.morphe.patches.shared.patches.dex.obfuscateExtensionFieldReferencePatch
 import app.morphe.patches.shared.patches.dex.obfuscateExtensionMethodReferencePatch
-import app.morphe.util.getReference
-import app.morphe.util.matchAllMethodIndicesForEach
-import app.morphe.util.matchSingle
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction

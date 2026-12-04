@@ -1,9 +1,9 @@
 package app.morphe.patches.toffee.config
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnBoxedBooleanEarly
 import app.morphe.patches.toffee.shared.Constants.COMPATIBILITY_TOFFEE
-import app.morphe.util.matchSingle
-import app.morphe.util.returnBoxedBooleanEarly
 
 @Suppress("unused")
 val splashAdPatch =

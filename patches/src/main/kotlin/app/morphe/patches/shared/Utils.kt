@@ -1,9 +1,9 @@
 package app.morphe.patches.shared
 
 import app.morphe.patcher.patch.ResourcePatchContext
+import app.morphe.patcher.util.p0Register
 import app.morphe.patches.shared.extension.com.android.tools.smali.dexlib2.iface.isNotExtension
 import app.morphe.util.ResourceGroup
-import app.morphe.util.p0Register
 import com.android.tools.smali.dexlib2.iface.ClassDef
 import com.android.tools.smali.dexlib2.iface.Method
 import java.io.FilterInputStream

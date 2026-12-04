@@ -38,7 +38,7 @@ private fun getRefreshToken(
     if (refreshToken.isEmpty()) {
         @Suppress("TooGenericExceptionCaught")
         try {
-            refreshToken = authToken["refreshToken"] as String
+            refreshToken = authToken.getString("refreshToken")
             Utils.showToastShort("refreshToken: $refreshToken")
 
             setRefreshToken(refreshToken)

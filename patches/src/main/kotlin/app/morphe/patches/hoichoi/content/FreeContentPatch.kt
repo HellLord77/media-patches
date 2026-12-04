@@ -1,9 +1,9 @@
 package app.morphe.patches.hoichoi.content
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.returnEarly
 import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI
-import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOITV
-import app.morphe.util.returnEarly
+import app.morphe.patches.hoichoi.shared.Constants.COMPATIBILITY_HOICHOI_TV
 
 @Suppress("unused")
 val freeContentPatch =
@@ -12,7 +12,7 @@ val freeContentPatch =
         description = "Marks content as free.",
         default = true,
     ) {
-        compatibleWith(COMPATIBILITY_HOICHOI, COMPATIBILITY_HOICHOITV)
+        compatibleWith(COMPATIBILITY_HOICHOI, COMPATIBILITY_HOICHOI_TV)
 
         execute {
             GetMonetizationModelFingerprint.matchAll().forEach {

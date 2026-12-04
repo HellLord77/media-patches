@@ -128,21 +128,21 @@ object LazyFingerprint : Fingerprint(
     parameters = listOf(Function0.toString()),
 )
 
-object FromJsonFingerprint : Fingerprint(
+object GsonFromJsonFingerprint : Fingerprint(
     definingClass = Gson.toString(),
     accessFlags = listOf(AccessFlags.PUBLIC),
     returnType = Object.toString(),
     parameters = listOf(String.toString(), Class.toString()),
 )
 
-object RequestFingerprint : Fingerprint(
+object ResponseRequestFingerprint : Fingerprint(
     definingClass = Response.toString(),
     accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
     returnType = Request.toString(),
     parameters = emptyList(),
 )
 
-object HeaderFingerprint :
+object RequestHeaderFingerprint :
     Fingerprint(
         definingClass = Request.toString(),
         accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),

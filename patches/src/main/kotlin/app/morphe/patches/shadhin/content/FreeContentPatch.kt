@@ -1,10 +1,10 @@
 package app.morphe.patches.shadhin.content
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnEarly
 import app.morphe.patches.shadhin.shared.Constants.COMPATIBILITY_SHADHIN
 import app.morphe.patches.shadhin.shared.morphe.com.gm.shadhin.MainContentModel
-import app.morphe.util.matchSingle
-import app.morphe.util.returnEarly
 
 @Suppress("unused")
 val freeContentPatch =

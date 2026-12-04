@@ -1,9 +1,9 @@
 package app.morphe.patches.all.pairip.bypass
 
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnEarly
 import app.morphe.patches.shared.morphe.com.pairip.licensecheck.LicenseClient
-import app.morphe.util.matchSingle
-import app.morphe.util.returnEarly
 
 @Suppress("unused")
 val bypassLicenseCheckPatch =

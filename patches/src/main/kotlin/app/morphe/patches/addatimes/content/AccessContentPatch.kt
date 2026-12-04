@@ -1,13 +1,13 @@
 package app.morphe.patches.addatimes.content
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.BytecodePatch
 import app.morphe.patcher.patch.Compatibility
+import app.morphe.patcher.patch.Patch
 import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.p0Register
 import app.morphe.patches.shared.Type
 import app.morphe.patches.shared.morphe.okhttp3.OkHttpClient
-import app.morphe.util.matchSingle
-import app.morphe.util.p0Register
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction21c
 import com.android.tools.smali.dexlib2.builder.instruction.BuilderInstruction35c
@@ -20,11 +20,11 @@ private const val EXTENSION_CLASS =
 fun accessContentPatch(
     name: String,
     compatibility: Compatibility,
-    sharedExtensionPatch: BytecodePatch,
+    sharedExtensionPatch: Patch,
 ) = bytecodePatch(
-    name = name,
-    description = "Enables access to content.",
-    default = true,
+    name,
+    "Enables access to content.",
+    true,
 ) {
     compatibleWith(compatibility)
 

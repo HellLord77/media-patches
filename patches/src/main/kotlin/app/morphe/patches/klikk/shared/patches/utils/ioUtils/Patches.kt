@@ -1,8 +1,8 @@
 package app.morphe.patches.klikk.shared.patches.utils.ioUtils
 
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.util.matchSingle
-import app.morphe.util.returnEarly
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnEarly
 
 val isUserLoggedInPatch =
     bytecodePatch {

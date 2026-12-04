@@ -3,8 +3,8 @@ package app.morphe.patches.epicon.content
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.util.matchSingle
-import app.morphe.util.returnBoxedBooleanEarly
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnBoxedBooleanEarly
 
 fun freeContentPatch(
     name: String,

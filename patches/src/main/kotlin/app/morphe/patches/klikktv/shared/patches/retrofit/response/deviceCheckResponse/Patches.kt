@@ -1,8 +1,8 @@
 package app.morphe.patches.klikktv.shared.patches.retrofit.response.deviceCheckResponse
 
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.util.matchSingle
-import app.morphe.util.returnBoxedBooleanEarly
+import app.morphe.patcher.util.matchSingle
+import app.morphe.patcher.util.returnBoxedBooleanEarly
 
 val getResultPatch =
     bytecodePatch {
