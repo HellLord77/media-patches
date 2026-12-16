@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.0-dev.1",
+  "version": "1.7.0",
   "patches": [
     {
       "name": "Access content",
@@ -596,40 +596,6 @@
       "compatiblePackages": [
         {
           "packageName": "com.addatimes.Addatimes",
-          "name": "AddatimesTV",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": "#F21D2F",
-          "signatures": [
-            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
-          ],
-          "formFactor": "TV",
-          "targets": [
-            {
-              "version": "5782",
-              "versionCodes": {
-                "ARM64_V8A": 51442,
-                "ARMEABI_V7A": 51442,
-                "X86_64": 51442,
-                "X86": 51442
-              },
-              "isExperimental": false,
-              "minSdk": 23,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Anonymous user",
-      "description": "Log in as anonymous user.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.addatimes.Addatimes",
           "name": "Addatimes",
           "description": null,
           "apkFileType": "XAPK",
@@ -649,6 +615,40 @@
               },
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Anonymous user",
+      "description": "Log in as anonymous user.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.addatimes.Addatimes",
+          "name": "AddatimesTV",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F21D2F",
+          "signatures": [
+            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
+          ],
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "5782",
+              "versionCodes": {
+                "ARM64_V8A": 51442,
+                "ARMEABI_V7A": 51442,
+                "X86_64": 51442,
+                "X86": 51442
+              },
+              "isExperimental": false,
+              "minSdk": 23,
               "description": null
             }
           ]
