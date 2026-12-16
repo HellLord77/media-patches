@@ -1,6 +1,6 @@
-@file:JvmName("HideVPNPatch")
+@file:JvmName("NetworkCapabilities")
 
-package app.morphe.extension.network.patches
+package app.morphe.extension.network.morphe.android.net
 
 import android.net.NetworkCapabilities
 
