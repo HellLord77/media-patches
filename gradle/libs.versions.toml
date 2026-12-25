@@ -6,7 +6,7 @@ gummy-bears = "0.16.0"
 morphe-library = "2.4.1"
 morphe-patcher = "2.9.0"
 #noinspection NewerVersionAvailable
-okhttp = "5.4.0"
+okhttp = "5.5.1"
 retrofit = "3.0.0"
 #noinspection UnusedVersionCatalogEntry
 smali = "a68ae1212f"
