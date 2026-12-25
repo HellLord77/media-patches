@@ -19,7 +19,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.7.1-dev.1](https://github.com/HellLord77/media-patches/releases/tag/v1.7.1-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**79 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.7.1-dev.2](https://github.com/HellLord77/media-patches/releases/tag/v1.7.1-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**79 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | 5 | <img src="https://publicmetadata.co.uk/com.prothomalo" width="24" height="24" align="absmiddle" alt=""> [**Chorki**](PATCHES.md#chorki-comprothomalo) | 4 | `2.4.3` | [`com.prothomalo`](https://play.google.com/store/apps/details?id=com.prothomalo) |
 | 6 | <img src="https://publicmetadata.co.uk/com.prothomalo.chorki" width="24" height="24" align="absmiddle" alt=""> [**Chorki TV (Android TV)**](PATCHES.md#chorki-tv-android-tv-comprothomalochorki) | 3 | `2.0.90`, `2.0.88` | [`com.prothomalo.chorki`](https://play.google.com/store/apps/details?id=com.prothomalo.chorki) |
 | 7 | <img src="https://publicmetadata.co.uk/net.live.ent.cinematic" width="24" height="24" align="absmiddle" alt=""> [**Cinematic**](PATCHES.md#cinematic-netliveentcinematic) | 1 | `4.23`, `4.22` | [`net.live.ent.cinematic`](https://play.google.com/store/apps/details?id=net.live.ent.cinematic) |
-| 8 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotv" width="24" height="24" align="absmiddle" alt=""> [**DeeptoPlay**](PATCHES.md#deeptoplay-comgotipathdeeptotv) | 2 | `2.2.10` | [`com.gotipath.deeptotv`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotv) |
-| 9 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotvapp" width="24" height="24" align="absmiddle" alt=""> [**DeeptoTV (Android TV)**](PATCHES.md#deeptotv-android-tv-comgotipathdeeptotvapp) | 2 | `2.0.4` | [`com.gotipath.deeptotvapp`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotvapp) |
+| 8 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotv" width="24" height="24" align="absmiddle" alt=""> [**DeeptoPlay**](PATCHES.md#deeptoplay-comgotipathdeeptotv) | 2 | `2.3.0` | [`com.gotipath.deeptotv`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotv) |
+| 9 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotvapp" width="24" height="24" align="absmiddle" alt=""> [**DeeptoTV (Android TV)**](PATCHES.md#deeptotv-android-tv-comgotipathdeeptotvapp) | 2 | `2.0.9` | [`com.gotipath.deeptotvapp`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotvapp) |
 | 10 | <img src="https://publicmetadata.co.uk/com.epic.docubay" width="24" height="24" align="absmiddle" alt=""> [**DocuBay**](PATCHES.md#docubay-comepicdocubay) | 4 | `1.1.142` | [`com.epic.docubay`](https://play.google.com/store/apps/details?id=com.epic.docubay) |
 | 11 | <img src="https://publicmetadata.co.uk/com.epic.docubay" width="24" height="24" align="absmiddle" alt=""> [**DOCUBAY (Android TV)**](PATCHES.md#docubay-android-tv-comepicdocubay) | 3 | `1.0.45` | [`com.epic.docubay`](https://play.google.com/store/apps/details?id=com.epic.docubay) |
 | 12 | <img src="https://publicmetadata.co.uk/com.epicchannel.epicon" width="24" height="24" align="absmiddle" alt=""> [**EPIC ON**](PATCHES.md#epic-on-comepicchannelepicon) | 4 | `4.0.26` | [`com.epicchannel.epicon`](https://play.google.com/store/apps/details?id=com.epicchannel.epicon) |

@@ -1,3 +1,10 @@
+## [1.7.1-dev.2](https://github.com/HellLord77/media-patches/compare/v1.7.1-dev.1...v1.7.1-dev.2) (2026-12-25)
+
+### 🚀 Updated App Support
+
+* **DeeptoPlay:** Port patches to newer version ([7534451](https://github.com/HellLord77/media-patches/commit/75344518627a6205c7ffde35309501c515a55974))
+* **DeeptoTV:** Port patches to newer version ([b812eeb](https://github.com/HellLord77/media-patches/commit/b812eeb7505e36d0ea4dbaef3ec1117b67a30b3a))
+
 ## [1.7.1-dev.1](https://github.com/HellLord77/media-patches/compare/v1.7.0...v1.7.1-dev.1) (2026-12-24)
 
 ### 🐛 Bug Fixes

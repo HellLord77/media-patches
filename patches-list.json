@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.1-dev.1",
+  "version": "1.7.1-dev.2",
   "patches": [
     {
       "name": "Access content",
@@ -1848,7 +1848,7 @@
           "packageName": "com.gotipath.deeptotv",
           "name": "DeeptoPlay",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#235FD9",
           "signatures": [
             "538383c8eef7771c7f76cf89e14aa9dab54c548ef62554fc0bbbcec526bd63fc"
@@ -1856,15 +1856,15 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.2.10",
+              "version": "2.3.0",
               "versionCodes": {
-                "ARM64_V8A": 2230,
-                "ARMEABI_V7A": 2230,
-                "X86_64": 2230,
-                "X86": 2230
+                "ARM64_V8A": 2235,
+                "ARMEABI_V7A": 2235,
+                "X86_64": 2235,
+                "X86": 2235
               },
               "isExperimental": false,
-              "minSdk": 24,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -1882,7 +1882,7 @@
           "packageName": "com.gotipath.deeptotvapp",
           "name": "DeeptoTV",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#235FD9",
           "signatures": [
             "760266fd701ea7e4b5b7997c857bef48a395c34deb7211d3d2149465e90fd534"
@@ -1890,12 +1890,12 @@
           "formFactor": "TV",
           "targets": [
             {
-              "version": "2.0.4",
+              "version": "2.0.9",
               "versionCodes": {
-                "ARM64_V8A": 204,
-                "ARMEABI_V7A": 204,
-                "X86_64": 204,
-                "X86": 204
+                "ARM64_V8A": 209,
+                "ARMEABI_V7A": 209,
+                "X86_64": 209,
+                "X86": 209
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -2607,7 +2607,7 @@
           "packageName": "com.gotipath.deeptotv",
           "name": "DeeptoPlay",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#235FD9",
           "signatures": [
             "538383c8eef7771c7f76cf89e14aa9dab54c548ef62554fc0bbbcec526bd63fc"
@@ -2615,15 +2615,15 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.2.10",
+              "version": "2.3.0",
               "versionCodes": {
-                "ARM64_V8A": 2230,
-                "ARMEABI_V7A": 2230,
-                "X86_64": 2230,
-                "X86": 2230
+                "ARM64_V8A": 2235,
+                "ARMEABI_V7A": 2235,
+                "X86_64": 2235,
+                "X86": 2235
               },
               "isExperimental": false,
-              "minSdk": 24,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -2641,7 +2641,7 @@
           "packageName": "com.gotipath.deeptotvapp",
           "name": "DeeptoTV",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#235FD9",
           "signatures": [
             "760266fd701ea7e4b5b7997c857bef48a395c34deb7211d3d2149465e90fd534"
@@ -2649,12 +2649,12 @@
           "formFactor": "TV",
           "targets": [
             {
-              "version": "2.0.4",
+              "version": "2.0.9",
               "versionCodes": {
-                "ARM64_V8A": 204,
-                "ARMEABI_V7A": 204,
-                "X86_64": 204,
-                "X86": 204
+                "ARM64_V8A": 209,
+                "ARMEABI_V7A": 209,
+                "X86_64": 209,
+                "X86": 209
               },
               "isExperimental": false,
               "minSdk": 24,
