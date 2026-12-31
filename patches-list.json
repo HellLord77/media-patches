@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.1",
+  "version": "1.7.2-dev.1",
   "patches": [
     {
       "name": "Access content",
@@ -179,6 +179,74 @@
               },
               "isExperimental": false,
               "minSdk": 23,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Access content",
+      "description": "Enables access to content.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.prothomalo",
+          "name": "Chorki",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#F22E62",
+          "signatures": [
+            "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.5.0",
+              "versionCodes": {
+                "ARM64_V8A": 326,
+                "ARMEABI_V7A": 326,
+                "X86_64": 326,
+                "X86": 326
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Access content",
+      "description": "Enables access to content.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.prothomalo.chorki",
+          "name": "Chorki TV",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#F22E62",
+          "signatures": [
+            "7b250394de1f89c1f3bcb5b94a3d8cbf6a0139d10428fc3d1f99c9e9bf3812a7"
+          ],
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.0.90",
+              "versionCodes": {
+                "ARM64_V8A": 290,
+                "ARMEABI_V7A": 290,
+                "X86_64": 290,
+                "X86": 290
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -596,40 +664,6 @@
       "compatiblePackages": [
         {
           "packageName": "com.addatimes.Addatimes",
-          "name": "Addatimes",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": "#F21D2F",
-          "signatures": [
-            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
-          ],
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "5849",
-              "versionCodes": {
-                "ARM64_V8A": 51519,
-                "ARMEABI_V7A": 51519,
-                "X86_64": 51519,
-                "X86": 51519
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Anonymous user",
-      "description": "Log in as anonymous user.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.addatimes.Addatimes",
           "name": "AddatimesTV",
           "description": null,
           "apkFileType": "XAPK",
@@ -649,6 +683,40 @@
               },
               "isExperimental": false,
               "minSdk": 23,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Anonymous user",
+      "description": "Log in as anonymous user.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.addatimes.Addatimes",
+          "name": "Addatimes",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F21D2F",
+          "signatures": [
+            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5849",
+              "versionCodes": {
+                "ARM64_V8A": 51519,
+                "ARMEABI_V7A": 51519,
+                "X86_64": 51519,
+                "X86": 51519
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -919,7 +987,7 @@
           "packageName": "com.prothomalo",
           "name": "Chorki",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375"
@@ -927,12 +995,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.4.3",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 311,
-                "ARMEABI_V7A": 311,
-                "X86_64": 311,
-                "X86": 311
+                "ARM64_V8A": 326,
+                "ARMEABI_V7A": 326,
+                "X86_64": 326,
+                "X86": 326
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -953,7 +1021,7 @@
           "packageName": "com.prothomalo.chorki",
           "name": "Chorki TV",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "7b250394de1f89c1f3bcb5b94a3d8cbf6a0139d10428fc3d1f99c9e9bf3812a7"
@@ -967,18 +1035,6 @@
                 "ARMEABI_V7A": 290,
                 "X86_64": 290,
                 "X86": 290
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.0.88",
-              "versionCodes": {
-                "ARM64_V8A": 288,
-                "ARMEABI_V7A": 288,
-                "X86_64": 288,
-                "X86": 288
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1204,7 +1260,7 @@
           "packageName": "com.prothomalo",
           "name": "Chorki",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375"
@@ -1212,12 +1268,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.4.3",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 311,
-                "ARMEABI_V7A": 311,
-                "X86_64": 311,
-                "X86": 311
+                "ARM64_V8A": 326,
+                "ARMEABI_V7A": 326,
+                "X86_64": 326,
+                "X86": 326
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1238,7 +1294,7 @@
           "packageName": "com.prothomalo.chorki",
           "name": "Chorki TV",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "7b250394de1f89c1f3bcb5b94a3d8cbf6a0139d10428fc3d1f99c9e9bf3812a7"
@@ -1252,18 +1308,6 @@
                 "ARMEABI_V7A": 290,
                 "X86_64": 290,
                 "X86": 290
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.0.88",
-              "versionCodes": {
-                "ARM64_V8A": 288,
-                "ARMEABI_V7A": 288,
-                "X86_64": 288,
-                "X86": 288
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1422,7 +1466,7 @@
           "packageName": "com.prothomalo",
           "name": "Chorki",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375"
@@ -1430,12 +1474,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.4.3",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 311,
-                "ARMEABI_V7A": 311,
-                "X86_64": 311,
-                "X86": 311
+                "ARM64_V8A": 326,
+                "ARMEABI_V7A": 326,
+                "X86_64": 326,
+                "X86": 326
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1768,7 +1812,7 @@
           "packageName": "com.prothomalo",
           "name": "Chorki",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375"
@@ -1776,12 +1820,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.4.3",
+              "version": "2.5.0",
               "versionCodes": {
-                "ARM64_V8A": 311,
-                "ARMEABI_V7A": 311,
-                "X86_64": 311,
-                "X86": 311
+                "ARM64_V8A": 326,
+                "ARMEABI_V7A": 326,
+                "X86_64": 326,
+                "X86": 326
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1802,7 +1846,7 @@
           "packageName": "com.prothomalo.chorki",
           "name": "Chorki TV",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E62",
           "signatures": [
             "7b250394de1f89c1f3bcb5b94a3d8cbf6a0139d10428fc3d1f99c9e9bf3812a7"
@@ -1816,18 +1860,6 @@
                 "ARMEABI_V7A": 290,
                 "X86_64": 290,
                 "X86": 290
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.0.88",
-              "versionCodes": {
-                "ARM64_V8A": 288,
-                "ARMEABI_V7A": 288,
-                "X86_64": 288,
-                "X86": 288
               },
               "isExperimental": false,
               "minSdk": 24,

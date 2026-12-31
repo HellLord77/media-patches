@@ -19,7 +19,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.7.1](https://github.com/HellLord77/media-patches/releases/tag/v1.7.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**79 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.7.2-dev.1](https://github.com/HellLord77/media-patches/releases/tag/v1.7.2-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**81 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -27,8 +27,8 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | 2 | <img src="https://publicmetadata.co.uk/com.addatimes.Addatimes" width="24" height="24" align="absmiddle" alt=""> [**AddatimesTV (Android TV)**](PATCHES.md#addatimestv-android-tv-comaddatimesaddatimes) | 4 | `5782` | [`com.addatimes.Addatimes`](https://play.google.com/store/apps/details?id=com.addatimes.Addatimes) |
 | 3 | <img src="https://publicmetadata.co.uk/com.bongo.bongobd" width="24" height="24" align="absmiddle" alt=""> [**Bongo**](PATCHES.md#bongo-combongobongobd) | 3 | `6.12.4` | [`com.bongo.bongobd`](https://play.google.com/store/apps/details?id=com.bongo.bongobd) |
 | 4 | <img src="https://publicmetadata.co.uk/com.bongo.bongobdandroidtv" width="24" height="24" align="absmiddle" alt=""> [**Bongo (Android TV)**](PATCHES.md#bongo-android-tv-combongobongobdandroidtv) | 2 | `1.17.2`, `1.17.1`, `1.16.9`, `1.16.7`, `1.16.5` | [`com.bongo.bongobdandroidtv`](https://play.google.com/store/apps/details?id=com.bongo.bongobdandroidtv) |
-| 5 | <img src="https://publicmetadata.co.uk/com.prothomalo" width="24" height="24" align="absmiddle" alt=""> [**Chorki**](PATCHES.md#chorki-comprothomalo) | 4 | `2.4.3` | [`com.prothomalo`](https://play.google.com/store/apps/details?id=com.prothomalo) |
-| 6 | <img src="https://publicmetadata.co.uk/com.prothomalo.chorki" width="24" height="24" align="absmiddle" alt=""> [**Chorki TV (Android TV)**](PATCHES.md#chorki-tv-android-tv-comprothomalochorki) | 3 | `2.0.90`, `2.0.88` | [`com.prothomalo.chorki`](https://play.google.com/store/apps/details?id=com.prothomalo.chorki) |
+| 5 | <img src="https://publicmetadata.co.uk/com.prothomalo" width="24" height="24" align="absmiddle" alt=""> [**Chorki**](PATCHES.md#chorki-comprothomalo) | 5 | `2.5.0` | [`com.prothomalo`](https://play.google.com/store/apps/details?id=com.prothomalo) |
+| 6 | <img src="https://publicmetadata.co.uk/com.prothomalo.chorki" width="24" height="24" align="absmiddle" alt=""> [**Chorki TV (Android TV)**](PATCHES.md#chorki-tv-android-tv-comprothomalochorki) | 4 | `2.0.90` | [`com.prothomalo.chorki`](https://play.google.com/store/apps/details?id=com.prothomalo.chorki) |
 | 7 | <img src="https://publicmetadata.co.uk/net.live.ent.cinematic" width="24" height="24" align="absmiddle" alt=""> [**Cinematic**](PATCHES.md#cinematic-netliveentcinematic) | 1 | `4.23`, `4.22` | [`net.live.ent.cinematic`](https://play.google.com/store/apps/details?id=net.live.ent.cinematic) |
 | 8 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotv" width="24" height="24" align="absmiddle" alt=""> [**DeeptoPlay**](PATCHES.md#deeptoplay-comgotipathdeeptotv) | 2 | `2.3.0` | [`com.gotipath.deeptotv`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotv) |
 | 9 | <img src="https://publicmetadata.co.uk/com.gotipath.deeptotvapp" width="24" height="24" align="absmiddle" alt=""> [**DeeptoTV (Android TV)**](PATCHES.md#deeptotv-android-tv-comgotipathdeeptotvapp) | 2 | `2.0.9` | [`com.gotipath.deeptotvapp`](https://play.google.com/store/apps/details?id=com.gotipath.deeptotvapp) |
