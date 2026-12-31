@@ -1,3 +1,9 @@
+## [1.7.2-dev.1](https://github.com/HellLord77/media-patches/compare/v1.7.1...v1.7.2-dev.1) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* **Chorki:** restore content access ([08a8dfe](https://github.com/HellLord77/media-patches/commit/08a8dfe9204f4936498bbf5c77183f91ec5acf8d))
+
 ## [1.7.1](https://github.com/HellLord77/media-patches/compare/v1.7.0...v1.7.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
