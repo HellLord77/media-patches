@@ -1,3 +1,12 @@
+## [1.7.2-dev.2](https://github.com/HellLord77/media-patches/compare/v1.7.2-dev.1...v1.7.2-dev.2) (2026-12-31)
+
+### 🚀 Updated App Support
+
+* **Bongo:** update to latest version ([01f1279](https://github.com/HellLord77/media-patches/commit/01f127960393205f527f42d38937690e4db319c4))
+* **Docubay:** update to latest version ([bc062ea](https://github.com/HellLord77/media-patches/commit/bc062ea19ba94fec40f980a9183ed12d0f67d81b))
+* **EPIC ON:** update to latest version ([bcd0ce9](https://github.com/HellLord77/media-patches/commit/bcd0ce9f552a1dabd64450e76ba2297ec2274a85))
+* **IScreen:** update to latest version ([fe6d2d6](https://github.com/HellLord77/media-patches/commit/fe6d2d6b780f75d30b642647a702dfcc56e28d3d))
+
 ## [1.7.2-dev.1](https://github.com/HellLord77/media-patches/compare/v1.7.1...v1.7.2-dev.1) (2026-12-31)
 
 ### 🐛 Bug Fixes

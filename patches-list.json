@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.2-dev.1",
+  "version": "1.7.2-dev.2",
   "patches": [
     {
       "name": "Access content",
@@ -80,20 +80,20 @@
           "packageName": "com.bongo.bongobd",
           "name": "Bongo",
           "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#D92534",
+          "apkFileType": "APKS",
+          "appIconColor": "#BF0615",
           "signatures": [
             "29ccbd820d40b90e7ab5206b20bcafa538508f842d21890aca39df9ee5aec9c6"
           ],
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.12.4",
+              "version": "6.12.5",
               "versionCodes": {
-                "ARM64_V8A": 210061204,
-                "ARMEABI_V7A": 210061204,
-                "X86_64": 210061204,
-                "X86": 210061204
+                "ARM64_V8A": 210061205,
+                "ARMEABI_V7A": 210061205,
+                "X86_64": 210061205,
+                "X86": 210061205
               },
               "isExperimental": false,
               "minSdk": 21,
@@ -272,12 +272,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.1.142",
+              "version": "1.1.143",
               "versionCodes": {
-                "ARM64_V8A": 212,
-                "ARMEABI_V7A": 212,
-                "X86_64": 212,
-                "X86": 212
+                "ARM64_V8A": 213,
+                "ARMEABI_V7A": 213,
+                "X86_64": 213,
+                "X86": 213
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -340,12 +340,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "4.0.26",
+              "version": "4.0.33",
               "versionCodes": {
-                "ARM64_V8A": 231,
-                "ARMEABI_V7A": 231,
-                "X86_64": 231,
-                "X86": 231
+                "ARM64_V8A": 233,
+                "ARMEABI_V7A": 233,
+                "X86_64": 233,
+                "X86": 233
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1063,12 +1063,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.1.142",
+              "version": "1.1.143",
               "versionCodes": {
-                "ARM64_V8A": 212,
-                "ARMEABI_V7A": 212,
-                "X86_64": 212,
-                "X86": 212
+                "ARM64_V8A": 213,
+                "ARMEABI_V7A": 213,
+                "X86_64": 213,
+                "X86": 213
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1122,12 +1122,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "4.0.26",
+              "version": "4.0.33",
               "versionCodes": {
-                "ARM64_V8A": 231,
-                "ARMEABI_V7A": 231,
-                "X86_64": 231,
-                "X86": 231
+                "ARM64_V8A": 233,
+                "ARMEABI_V7A": 233,
+                "X86_64": 233,
+                "X86": 233
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1500,20 +1500,20 @@
           "packageName": "com.bongo.bongobd",
           "name": "Bongo",
           "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#D92534",
+          "apkFileType": "APKS",
+          "appIconColor": "#BF0615",
           "signatures": [
             "29ccbd820d40b90e7ab5206b20bcafa538508f842d21890aca39df9ee5aec9c6"
           ],
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.12.4",
+              "version": "6.12.5",
               "versionCodes": {
-                "ARM64_V8A": 210061204,
-                "ARMEABI_V7A": 210061204,
-                "X86_64": 210061204,
-                "X86": 210061204
+                "ARM64_V8A": 210061205,
+                "ARMEABI_V7A": 210061205,
+                "X86_64": 210061205,
+                "X86": 210061205
               },
               "isExperimental": false,
               "minSdk": 21,
@@ -1778,20 +1778,20 @@
           "packageName": "com.bongo.bongobd",
           "name": "Bongo",
           "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#D92534",
+          "apkFileType": "APKS",
+          "appIconColor": "#BF0615",
           "signatures": [
             "29ccbd820d40b90e7ab5206b20bcafa538508f842d21890aca39df9ee5aec9c6"
           ],
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "6.12.4",
+              "version": "6.12.5",
               "versionCodes": {
-                "ARM64_V8A": 210061204,
-                "ARMEABI_V7A": 210061204,
-                "X86_64": 210061204,
-                "X86": 210061204
+                "ARM64_V8A": 210061205,
+                "ARMEABI_V7A": 210061205,
+                "X86_64": 210061205,
+                "X86": 210061205
               },
               "isExperimental": false,
               "minSdk": 21,
@@ -1956,12 +1956,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.1.142",
+              "version": "1.1.143",
               "versionCodes": {
-                "ARM64_V8A": 212,
-                "ARMEABI_V7A": 212,
-                "X86_64": 212,
-                "X86": 212
+                "ARM64_V8A": 213,
+                "ARMEABI_V7A": 213,
+                "X86_64": 213,
+                "X86": 213
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1990,12 +1990,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "4.0.26",
+              "version": "4.0.33",
               "versionCodes": {
-                "ARM64_V8A": 231,
-                "ARMEABI_V7A": 231,
-                "X86_64": 231,
-                "X86": 231
+                "ARM64_V8A": 233,
+                "ARMEABI_V7A": 233,
+                "X86_64": 233,
+                "X86": 233
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -2121,7 +2121,7 @@
           "packageName": "com.rockstreamer.iscreen",
           "name": "IScreen",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E3E",
           "signatures": [
             "55c2444d7e72a523828866ecf6188b95022f61c40117c52f7fbec00ad509dad6"
@@ -2129,75 +2129,15 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.2.51",
+              "version": "2.2.61",
               "versionCodes": {
-                "ARM64_V8A": 318,
-                "ARMEABI_V7A": 318,
-                "X86_64": 318,
-                "X86": 318
+                "ARM64_V8A": 323,
+                "ARMEABI_V7A": 323,
+                "X86_64": 323,
+                "X86": 323
               },
               "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.50",
-              "versionCodes": {
-                "ARM64_V8A": 317,
-                "ARMEABI_V7A": 317,
-                "X86_64": 317,
-                "X86": 317
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.41",
-              "versionCodes": {
-                "ARM64_V8A": 310,
-                "ARMEABI_V7A": 310,
-                "X86_64": 310,
-                "X86": 310
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.31",
-              "versionCodes": {
-                "ARM64_V8A": 300,
-                "ARMEABI_V7A": 300,
-                "X86_64": 300,
-                "X86": 300
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.15",
-              "versionCodes": {
-                "ARM64_V8A": 285,
-                "ARMEABI_V7A": 285,
-                "X86_64": 285,
-                "X86": 285
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.7",
-              "versionCodes": {
-                "ARM64_V8A": 278,
-                "ARMEABI_V7A": 278,
-                "X86_64": 278,
-                "X86": 278
-              },
-              "isExperimental": false,
-              "minSdk": 24,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -2707,7 +2647,7 @@
           "packageName": "com.rockstreamer.iscreen",
           "name": "IScreen",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E3E",
           "signatures": [
             "55c2444d7e72a523828866ecf6188b95022f61c40117c52f7fbec00ad509dad6"
@@ -2715,75 +2655,15 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.2.51",
+              "version": "2.2.61",
               "versionCodes": {
-                "ARM64_V8A": 318,
-                "ARMEABI_V7A": 318,
-                "X86_64": 318,
-                "X86": 318
+                "ARM64_V8A": 323,
+                "ARMEABI_V7A": 323,
+                "X86_64": 323,
+                "X86": 323
               },
               "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.50",
-              "versionCodes": {
-                "ARM64_V8A": 317,
-                "ARMEABI_V7A": 317,
-                "X86_64": 317,
-                "X86": 317
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.41",
-              "versionCodes": {
-                "ARM64_V8A": 310,
-                "ARMEABI_V7A": 310,
-                "X86_64": 310,
-                "X86": 310
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.31",
-              "versionCodes": {
-                "ARM64_V8A": 300,
-                "ARMEABI_V7A": 300,
-                "X86_64": 300,
-                "X86": 300
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.15",
-              "versionCodes": {
-                "ARM64_V8A": 285,
-                "ARMEABI_V7A": 285,
-                "X86_64": 285,
-                "X86": 285
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.7",
-              "versionCodes": {
-                "ARM64_V8A": 278,
-                "ARMEABI_V7A": 278,
-                "X86_64": 278,
-                "X86": 278
-              },
-              "isExperimental": false,
-              "minSdk": 24,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -2903,12 +2783,37 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.1.142",
+              "version": "1.1.143",
               "versionCodes": {
-                "ARM64_V8A": 212,
-                "ARMEABI_V7A": 212,
-                "X86_64": 212,
-                "X86": 212
+                "ARM64_V8A": 213,
+                "ARMEABI_V7A": 213,
+                "X86_64": 213,
+                "X86": 213
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.epic.docubay",
+          "name": "DOCUBAY",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#590202",
+          "signatures": [
+            "4cf1fc138d8f115aa5ac856fb9464e6fc12a9503aac87dbf882f10c7415d3f06"
+          ],
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "1.0.45",
+              "versionCodes": {
+                "ARM64_V8A": 10065,
+                "ARMEABI_V7A": 10065,
+                "X86_64": 10065,
+                "X86": 10065
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -2937,12 +2842,37 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "4.0.26",
+              "version": "4.0.33",
               "versionCodes": {
-                "ARM64_V8A": 231,
-                "ARMEABI_V7A": 231,
-                "X86_64": 231,
-                "X86": 231
+                "ARM64_V8A": 233,
+                "ARMEABI_V7A": 233,
+                "X86_64": 233,
+                "X86": 233
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        },
+        {
+          "packageName": "com.epicchannel.epicon",
+          "name": "EPIC ON",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#6F048C",
+          "signatures": [
+            "ee0d9ea1ab9d9225ae5b150c1dbed8827eaa2742f5c39b43717abf6041bcc17d"
+          ],
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "1.1.92",
+              "versionCodes": {
+                "ARM64_V8A": 21112,
+                "ARMEABI_V7A": 21112,
+                "X86_64": 21112,
+                "X86": 21112
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -3162,7 +3092,7 @@
           "packageName": "com.rockstreamer.iscreen",
           "name": "IScreen",
           "description": null,
-          "apkFileType": "XAPK",
+          "apkFileType": "APKS",
           "appIconColor": "#F22E3E",
           "signatures": [
             "55c2444d7e72a523828866ecf6188b95022f61c40117c52f7fbec00ad509dad6"
@@ -3170,75 +3100,15 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.2.51",
+              "version": "2.2.61",
               "versionCodes": {
-                "ARM64_V8A": 318,
-                "ARMEABI_V7A": 318,
-                "X86_64": 318,
-                "X86": 318
+                "ARM64_V8A": 323,
+                "ARMEABI_V7A": 323,
+                "X86_64": 323,
+                "X86": 323
               },
               "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.50",
-              "versionCodes": {
-                "ARM64_V8A": 317,
-                "ARMEABI_V7A": 317,
-                "X86_64": 317,
-                "X86": 317
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.41",
-              "versionCodes": {
-                "ARM64_V8A": 310,
-                "ARMEABI_V7A": 310,
-                "X86_64": 310,
-                "X86": 310
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.31",
-              "versionCodes": {
-                "ARM64_V8A": 300,
-                "ARMEABI_V7A": 300,
-                "X86_64": 300,
-                "X86": 300
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.15",
-              "versionCodes": {
-                "ARM64_V8A": 285,
-                "ARMEABI_V7A": 285,
-                "X86_64": 285,
-                "X86": 285
-              },
-              "isExperimental": false,
-              "minSdk": 24,
-              "description": null
-            },
-            {
-              "version": "2.2.7",
-              "versionCodes": {
-                "ARM64_V8A": 278,
-                "ARMEABI_V7A": 278,
-                "X86_64": 278,
-                "X86": 278
-              },
-              "isExperimental": false,
-              "minSdk": 24,
+              "minSdk": 29,
               "description": null
             }
           ]

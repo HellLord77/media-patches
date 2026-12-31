@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.7.2-dev.1** (`dev`) · **81 patches** across **24 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.7.2-dev.2** (`dev`) · **83 patches** across **24 apps** · back to [README](README.md)
 
 ---
 
@@ -38,7 +38,7 @@
 
 <img src="https://publicmetadata.co.uk/com.bongo.bongobd" width="48" height="48" alt="">
 
-**Supported versions:** `6.12.4`
+**Supported versions:** `6.12.5`
 
 | Patch | Details |
 |---|---|
@@ -134,7 +134,7 @@
 
 <img src="https://publicmetadata.co.uk/com.epic.docubay" width="48" height="48" alt="">
 
-**Supported versions:** `1.1.142`
+**Supported versions:** `1.1.143`
 
 | Patch | Details |
 |---|---|
@@ -156,6 +156,7 @@
 | **Access content** | Enables access to content. |
 | **Anonymous user** | Log in as subscribed anonymous user. |
 | **Bypass PairIP** | Bypasses PairIP checks. |
+| **Hide root** | Hides device root status. |
 
 ---
 
@@ -163,7 +164,7 @@
 
 <img src="https://publicmetadata.co.uk/com.epicchannel.epicon" width="48" height="48" alt="">
 
-**Supported versions:** `4.0.26`
+**Supported versions:** `4.0.33`
 
 | Patch | Details |
 |---|---|
@@ -186,6 +187,7 @@
 | **Bypass PairIP** | Bypasses PairIP checks. |
 | **Default source** | Use default media source for video player. |
 | **Free content** | Marks content as free. |
+| **Hide root** | Hides device root status. |
 
 ---
 
@@ -223,7 +225,7 @@
 
 <img src="https://publicmetadata.co.uk/com.rockstreamer.iscreen" width="48" height="48" alt="">
 
-**Supported versions:** `2.2.51` `2.2.50` `2.2.41` `2.2.31` `2.2.15` `2.2.7`
+**Supported versions:** `2.2.61`
 
 | Patch | Details |
 |---|---|
