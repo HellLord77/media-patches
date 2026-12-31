@@ -9,11 +9,11 @@ object ConstantFunctions {
     override fun toString() = "Lcom/epicchannel/epicon/utils/constant/ConstantFunctions;"
 
     object IsDeviceRootedFingerprint : Fingerprint(
-            definingClass = ConstantFunctions.toString(),
-            name = "isDeviceRooted",
-            accessFlags =
-                listOf(AccessFlags.PUBLIC, AccessFlags.FINAL, AccessFlags.DECLARED_SYNCHRONIZED),
-            returnType = Type.boolean,
-            parameters = listOf(Context.toString()),
-        )
+        definingClass = ConstantFunctions.toString(),
+        name = "isDeviceRooted",
+        accessFlags =
+            listOf(AccessFlags.PUBLIC, AccessFlags.FINAL, AccessFlags.DECLARED_SYNCHRONIZED),
+        returnType = Type.boolean,
+        parameters = listOf(Context.toString()),
+    )
 }
