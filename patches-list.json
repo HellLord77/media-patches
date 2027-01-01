@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.7.2-dev.2",
+  "version": "1.8.0-dev.1",
   "patches": [
     {
       "name": "Access content",
@@ -204,12 +204,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.0",
+              "version": "2.5.2",
               "versionCodes": {
-                "ARM64_V8A": 326,
-                "ARMEABI_V7A": 326,
-                "X86_64": 326,
-                "X86": 326
+                "ARM64_V8A": 329,
+                "ARMEABI_V7A": 329,
+                "X86_64": 329,
+                "X86": 329
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -664,40 +664,6 @@
       "compatiblePackages": [
         {
           "packageName": "com.addatimes.Addatimes",
-          "name": "AddatimesTV",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": "#F21D2F",
-          "signatures": [
-            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
-          ],
-          "formFactor": "TV",
-          "targets": [
-            {
-              "version": "5782",
-              "versionCodes": {
-                "ARM64_V8A": 51442,
-                "ARMEABI_V7A": 51442,
-                "X86_64": 51442,
-                "X86": 51442
-              },
-              "isExperimental": false,
-              "minSdk": 23,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Anonymous user",
-      "description": "Log in as anonymous user.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.addatimes.Addatimes",
           "name": "Addatimes",
           "description": null,
           "apkFileType": "XAPK",
@@ -717,6 +683,40 @@
               },
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Anonymous user",
+      "description": "Log in as anonymous user.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.addatimes.Addatimes",
+          "name": "AddatimesTV",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F21D2F",
+          "signatures": [
+            "4b287bb24e392f6f4a0a0a2a9ad56a86628ce84fedad92ed3d0421267c15e99c"
+          ],
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "5782",
+              "versionCodes": {
+                "ARM64_V8A": 51442,
+                "ARMEABI_V7A": 51442,
+                "X86_64": 51442,
+                "X86": 51442
+              },
+              "isExperimental": false,
+              "minSdk": 23,
               "description": null
             }
           ]
@@ -995,12 +995,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.0",
+              "version": "2.5.2",
               "versionCodes": {
-                "ARM64_V8A": 326,
-                "ARMEABI_V7A": 326,
-                "X86_64": 326,
-                "X86": 326
+                "ARM64_V8A": 329,
+                "ARMEABI_V7A": 329,
+                "X86_64": 329,
+                "X86": 329
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1268,12 +1268,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.0",
+              "version": "2.5.2",
               "versionCodes": {
-                "ARM64_V8A": 326,
-                "ARMEABI_V7A": 326,
-                "X86_64": 326,
-                "X86": 326
+                "ARM64_V8A": 329,
+                "ARMEABI_V7A": 329,
+                "X86_64": 329,
+                "X86": 329
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1474,12 +1474,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.0",
+              "version": "2.5.2",
               "versionCodes": {
-                "ARM64_V8A": 326,
-                "ARMEABI_V7A": 326,
-                "X86_64": 326,
-                "X86": 326
+                "ARM64_V8A": 329,
+                "ARMEABI_V7A": 329,
+                "X86_64": 329,
+                "X86": 329
               },
               "isExperimental": false,
               "minSdk": 24,
@@ -1735,6 +1735,40 @@
       "options": []
     },
     {
+      "name": "Disable update",
+      "description": "Disables forced update.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.digivive.platform8",
+          "name": "Platform8",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#F21B54",
+          "signatures": [
+            "25533fece94a83e9b22c01555bb7a17fc57c18cba9f8fb0d71b5a40d59c33479"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "9.66.23",
+              "versionCodes": {
+                "ARM64_V8A": 96623,
+                "ARMEABI_V7A": 96623,
+                "X86_64": 96623,
+                "X86": 96623
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Fake user",
       "description": "Fakes logged in user",
       "default": true,
@@ -1820,12 +1854,12 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.5.0",
+              "version": "2.5.2",
               "versionCodes": {
-                "ARM64_V8A": 326,
-                "ARMEABI_V7A": 326,
-                "X86_64": 326,
-                "X86": 326
+                "ARM64_V8A": 329,
+                "ARMEABI_V7A": 329,
+                "X86_64": 329,
+                "X86": 329
               },
               "isExperimental": false,
               "minSdk": 24,

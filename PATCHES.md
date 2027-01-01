@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.7.2-dev.2** (`dev`) · **83 patches** across **24 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.8.0-dev.1** (`dev`) · **84 patches** across **24 apps** · back to [README](README.md)
 
 ---
 
@@ -65,7 +65,7 @@
 
 <img src="https://publicmetadata.co.uk/com.prothomalo" width="48" height="48" alt="">
 
-**Supported versions:** `2.5.0`
+**Supported versions:** `2.5.2`
 
 | Patch | Details |
 |---|---|
@@ -302,6 +302,7 @@
 |---|---|
 | **Access content** | Enables access to content. |
 | **Anonymous user** | Log in as anonymous user. |
+| **Disable update** | Disables forced update. |
 | **Free content** | Marks content as free. |
 
 ---

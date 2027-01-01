@@ -1,3 +1,17 @@
+## [1.8.0-dev.1](https://github.com/HellLord77/media-patches/compare/v1.7.2-dev.2...v1.8.0-dev.1) (2027-01-01)
+
+### ✨ New Features
+
+* **Platform8:** Disable forced update ([0243107](https://github.com/HellLord77/media-patches/commit/024310735e5a1ee6d0c970043112f316a4a926e2))
+
+### 🐛 Bug Fixes
+
+* patches now fully compatible with android api ([ef85965](https://github.com/HellLord77/media-patches/commit/ef859650dfdb3c4e7e52fd82b18df1d61b8e63e2)), closes [#33](https://github.com/HellLord77/media-patches/issues/33)
+
+### 🚀 Updated App Support
+
+* **Chorki:** port patches to latest version ([08c3f32](https://github.com/HellLord77/media-patches/commit/08c3f32fb7aef38c604d00afbda3e0274ded262a))
+
 ## [1.7.2-dev.2](https://github.com/HellLord77/media-patches/compare/v1.7.2-dev.1...v1.7.2-dev.2) (2026-12-31)
 
 ### 🚀 Updated App Support
