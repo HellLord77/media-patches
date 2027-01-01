@@ -14,7 +14,7 @@ object DataSpec {
             definingClass = DataSpec.toString(),
             name = "<clinit>",
             accessFlags = listOf(AccessFlags.STATIC, AccessFlags.CONSTRUCTOR),
-            returnType = Type.void,
+            returnType = Type.VOID,
             parameters = emptyList(),
         )
 
@@ -23,7 +23,7 @@ object DataSpec {
             definingClass = DataSpec.toString(),
             name = "<init>",
             accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.CONSTRUCTOR),
-            returnType = Type.void,
+            returnType = Type.VOID,
             parameters = listOf(Uri.toString()),
         )
 

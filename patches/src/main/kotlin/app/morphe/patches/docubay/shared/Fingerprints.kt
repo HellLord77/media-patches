@@ -8,6 +8,6 @@ import com.android.tools.smali.dexlib2.AccessFlags
 object ConstantFunctionsIsDeviceRootedFingerprint : Fingerprint(
     accessFlags =
         listOf(AccessFlags.PUBLIC, AccessFlags.FINAL, AccessFlags.DECLARED_SYNCHRONIZED),
-    returnType = Type.boolean,
+    returnType = Type.BOOLEAN,
     parameters = listOf(Context.toString()),
 )

@@ -126,8 +126,4 @@ tasks {
     publish {
         dependsOn("generatePatchesList")
     }
-
-    checkAndroidApi {
-        ignoreFailures = true // FIXME
-    }
 }

@@ -9,6 +9,6 @@ object ConstantFunctionsIsDeviceRootedFingerprint : Fingerprint(
     definingClass = "Lcom/epicchannel/epicon/",
     accessFlags =
         listOf(AccessFlags.PUBLIC, AccessFlags.FINAL, AccessFlags.DECLARED_SYNCHRONIZED),
-    returnType = Type.boolean,
+    returnType = Type.BOOLEAN,
     parameters = listOf(Context.toString()),
 )

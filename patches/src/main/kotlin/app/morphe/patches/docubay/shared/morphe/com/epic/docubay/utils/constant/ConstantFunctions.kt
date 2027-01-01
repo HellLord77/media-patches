@@ -12,7 +12,7 @@ object ConstantFunctions {
         definingClass = ConstantFunctions.toString(),
         name = "isUserLoggedIn",
         accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.STATIC, AccessFlags.FINAL),
-        returnType = Type.boolean,
+        returnType = Type.BOOLEAN,
         parameters = emptyList(),
     )
 
@@ -21,7 +21,7 @@ object ConstantFunctions {
         name = "isDeviceRooted",
         accessFlags =
             listOf(AccessFlags.PUBLIC, AccessFlags.FINAL, AccessFlags.DECLARED_SYNCHRONIZED),
-        returnType = Type.boolean,
+        returnType = Type.BOOLEAN,
         parameters = listOf(Context.toString()),
     )
 
@@ -29,7 +29,7 @@ object ConstantFunctions {
         definingClass = ConstantFunctions.toString(),
         name = "isUserSubscribed",
         accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
-        returnType = Type.boolean,
+        returnType = Type.BOOLEAN,
         parameters = emptyList(),
     )
 }
