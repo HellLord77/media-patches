@@ -28,26 +28,26 @@ val freeContentPatch =
                     // content_access -> content_access_token
                     when (arch) {
                         CpuArchitecture.ARMEABI_V7A -> {
-                            // ADD R2, R5, #0xA000 -> ADD R2, R5, #0xA000
-                            // LDR R2, [R2,#0x9D3] -> LDR R2, [R2,#0x8EF]
+                            // ADD R2, R5, #0x9000 -> ADD R2, R5, #0x9000
+                            // LDR R2, [R2,#0x72F] -> LDR R2, [R2,#0x62F]
                             """
-                                0a 2a 85 e2
-                                d3 29 92 e5
+                                09 2a 85 e2
+                                2f 27 92 e5
                             """ asPatternTo """
-                                0a 2a 85 e2
-                                ef 28 92 e5
+                                09 2a 85 e2
+                                2f 26 92 e5
                             """ inFile lib
                         }
 
                         CpuArchitecture.ARM64_V8A -> {
-                            // ADD X2, X27, #0x13,LSL#12 -> ADD X2, X27, #0x13,LSL#12
-                            // LDR X2, [X2,#0xBD8] -> LDR X2, [X2,#0xA20]
+                            // ADD X2, X27, #0x11,LSL#12 -> ADD X2, X27, #0x11,LSL#12
+                            // LDR X2, [X2,#0x748] -> LDR X2, [X2,#0x548]
                             """
-                                62 4f 40 91
-                                42 ec 45 f9
+                                62 47 40 91
+                                42 a4 43 f9
                             """ asPatternTo """
-                                62 4f 40 91
-                                42 10 45 f9
+                                62 47 40 91
+                                42 a4 42 f9
                             """ inFile lib
                         }
 

@@ -31,25 +31,25 @@ val bypassLoginPatch =
                         when (arch) {
                             CpuArchitecture.ARMEABI_V7A -> {
                                 // ADD R2, R5, #0xD000 -> ADD R2, R5, #0xD000
-                                // LDR R2, [R2,#0xBEB] -> LDR R2, [R2,#0xB2B]
+                                // LDR R2, [R2,#0xF2F] -> LDR R2, [R2,#0xED7]
                                 """
                                     0d 2a 85 e2
-                                    eb 2b 92 e5
+                                    2f 2f 92 e5
                                 """ asPatternTo """
                                     0d 2a 85 e2
-                                    2b 2b 92 e5
+                                    d7 2e 92 e5
                                 """ inFile lib
                             }
 
                             CpuArchitecture.ARM64_V8A -> {
-                                // ADD X2, X27, #0x19,LSL#12 -> ADD X2, X27, #0x19,LSL#12
-                                // LDR X2, [X2,#0xF40] -> LDR X2, [X2,#0xDC0]
+                                // ADD X2, X27, #0x1A,LSL#12 -> ADD X2, X27, #0x1A,LSL#12
+                                // LDR X2, [X2,#0x578] -> LDR X2, [X2,#0x4C8]
                                 """
-                                    62 67 40 91
-                                    42 a0 47 f9
+                                    62 6b 40 91
+                                    42 bc 42 f9
                                 """ asPatternTo """
-                                    62 67 40 91
-                                    42 e0 46 f9
+                                    62 6b 40 91
+                                    42 64 42 f9
                                 """ inFile lib
                             }
 
